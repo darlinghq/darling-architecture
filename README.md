@@ -2,7 +2,7 @@
 
 ## Upstream URL
 
-https://github.com/apple-oss-distributions/architecture/tree/architecture-279
+https://github.com/apple-oss-distributions/architecture/tree/architecture-282
 
 ## Updating Source
 
